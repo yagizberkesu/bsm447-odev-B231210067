@@ -1,0 +1,37 @@
+﻿# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+
+# Android
+*.apk
+*.aab
+*.keystore
+*.jks
+local.properties
+.gradle/
+
+# iOS
+Pods/
+*.xcworkspace/xcuserdata/
+*.xcodeproj/xcuserdata/
+DerivedData/
+
+# Ortam ve gizli dosyalar
+.env
+.env.*
+*.pem
+google-services.json
+GoogleService-Info.plist
+
+# Editör ve OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
