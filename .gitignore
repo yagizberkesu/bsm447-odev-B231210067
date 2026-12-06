@@ -1,5 +1,6 @@
-﻿# Node
+﻿# Node / Expo
 node_modules/
+.expo/
 npm-debug.log*
 yarn-error.log*
 
