@@ -1,4 +1,4 @@
-﻿# Kitap Rafı
+# Kitap Rafı
 
 BSM447 Mobil Uygulama Geliştirme dönem ödevi. React Native + Expo ile yazılmış, üç ekranlı bir uygulama.
 
@@ -38,3 +38,4 @@ Telefonda Expo Go ile açmak için terminaldeki QR kodunu tarayın. Telefon ve b
 - Ekran görüntüleri: _eklenecek_
 - APK bağlantısı: _eklenecek_ (`eas build -p android --profile preview`)
 - Ekran kaydı (en fazla 1 dakika): _eklenecek_
+ 
