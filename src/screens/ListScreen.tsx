@@ -57,9 +57,11 @@ export default function ListScreen() {
         clearButtonMode="while-editing"
       />
 
-      <Text style={styles.count}>
-        {filtered.length === 0 ? 'Sonuç bulunamadı' : `${filtered.length} kayıt`}
-      </Text>
+      {books.length > 0 && (
+        <Text style={styles.count}>
+          {filtered.length === 0 ? 'Sonuç bulunamadı' : `${filtered.length} kayıt`}
+        </Text>
+      )}
 
       <FlatList
         data={filtered}
