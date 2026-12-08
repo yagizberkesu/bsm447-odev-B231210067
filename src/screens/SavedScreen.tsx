@@ -3,7 +3,7 @@ import React from 'react';
 import { FlatList, StyleSheet, Text, TouchableOpacity, View } from 'react-native';
 import { useSaved } from '../store';
 import { Book, coverUrl } from '../types';
-import { Cover } from './ListScreen';
+import { Cover } from '../components/Cover';
 
 export default function SavedScreen() {
   const navigation = useNavigation<any>();

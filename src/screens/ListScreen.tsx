@@ -3,13 +3,13 @@ import React, { useMemo, useState } from 'react';
 import {
   ActivityIndicator,
   FlatList,
-  Image,
   StyleSheet,
   Text,
   TextInput,
   TouchableOpacity,
   View,
 } from 'react-native';
+import { Cover } from '../components/Cover';
 import { useBooks } from '../store';
 import { Book, coverUrl } from '../types';
 
@@ -85,17 +85,6 @@ export default function ListScreen() {
   );
 }
 
-export function Cover({ uri }: { uri: string | null }) {
-  if (!uri) {
-    return (
-      <View style={[styles.cover, styles.coverPlaceholder]}>
-        <Text style={styles.placeholderText}>Kapak yok</Text>
-      </View>
-    );
-  }
-  return <Image source={{ uri }} style={styles.cover} resizeMode="cover" />;
-}
-
 const styles = StyleSheet.create({
   container: { flex: 1, padding: 12, backgroundColor: '#fff' },
   center: { flex: 1, alignItems: 'center', justifyContent: 'center', padding: 24, gap: 12 },
@@ -119,7 +108,4 @@ const styles = StyleSheet.create({
   rowText: { flex: 1, marginLeft: 12, justifyContent: 'center' },
   title: { fontSize: 16, fontWeight: '600' },
   author: { marginTop: 4, color: '#666' },
-  cover: { width: 60, height: 90, borderRadius: 4, backgroundColor: '#eee' },
-  coverPlaceholder: { alignItems: 'center', justifyContent: 'center' },
-  placeholderText: { fontSize: 10, color: '#888' },
 });

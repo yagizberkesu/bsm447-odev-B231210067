@@ -3,7 +3,7 @@ import React from 'react';
 import { Button, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSaved } from '../store';
 import { RootStackParamList, coverUrl } from '../types';
-import { Cover } from './ListScreen';
+import { Cover } from '../components/Cover';
 
 export default function DetailScreen() {
   const route = useRoute<RouteProp<RootStackParamList, 'Detay'>>();
