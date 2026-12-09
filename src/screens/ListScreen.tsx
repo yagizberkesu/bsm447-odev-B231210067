@@ -20,7 +20,8 @@ export default function ListScreen() {
 
   // Büyük/küçük harf duyarsız arama (başlık ve yazar).
   const filtered = useMemo(() => {
-    const q = query.trim().toLocaleLowerCase('tr-TR');
+    // Baştaki/sondaki ve aradaki fazla boşlukları tek boşluğa indirger.
+    const q = query.trim().replace(/\s+/g, ' ').toLocaleLowerCase('tr-TR');
     if (!q) return books;
     return books.filter(
       (b) =>
