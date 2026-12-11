@@ -32,9 +32,17 @@ export default function DetailScreen() {
         <Text style={styles.value}>{book.editionCount ?? 'Bilinmiyor'}</Text>
 
         <Text style={styles.label}>Konular</Text>
-        <Text style={styles.value}>
-          {book.subjects.length > 0 ? book.subjects.join(', ') : 'Konu bilgisi yok'}
-        </Text>
+        {book.subjects.length > 0 ? (
+          <View style={styles.chips}>
+            {book.subjects.map((s) => (
+              <Text key={s} style={styles.chip}>
+                {s}
+              </Text>
+            ))}
+          </View>
+        ) : (
+          <Text style={styles.value}>Konu bilgisi yok</Text>
+        )}
       </View>
 
       <Button
@@ -60,4 +68,12 @@ const styles = StyleSheet.create({
   infoBlock: { alignSelf: 'stretch', marginVertical: 16, gap: 4 },
   label: { fontSize: 13, color: '#888', marginTop: 8 },
   value: { fontSize: 16 },
+  chips: { flexDirection: 'row', flexWrap: 'wrap', gap: 6, marginTop: 4 },
+  chip: {
+    paddingHorizontal: 10,
+    paddingVertical: 4,
+    borderRadius: 12,
+    backgroundColor: '#eee',
+    fontSize: 13,
+  },
 });
