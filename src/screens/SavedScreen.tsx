@@ -24,6 +24,9 @@ export default function SavedScreen() {
       style={styles.container}
       data={saved}
       keyExtractor={(item: Book) => item.key}
+      ListHeaderComponent={
+        <Text style={styles.count}>{`${saved.length} kayıtlı kitap`}</Text>
+      }
       renderItem={({ item }) => (
         <TouchableOpacity
           style={styles.row}
@@ -48,6 +51,7 @@ const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: '#fff' },
   center: { flex: 1, alignItems: 'center', justifyContent: 'center', padding: 24 },
   muted: { color: '#666', textAlign: 'center' },
+  count: { padding: 12, color: '#666' },
   row: {
     flexDirection: 'row',
     padding: 12,
