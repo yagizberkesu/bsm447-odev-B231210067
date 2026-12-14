@@ -5,12 +5,16 @@ import { useSaved } from '../store';
 import { RootStackParamList, coverUrl } from '../types';
 import { Cover } from '../components/Cover';
 
+// Bu yıldan önce ilk yayımlanan kitaplar "Klasik" olarak işaretlenir.
+const KLASIK_YIL_SINIRI = 1950;
+
 export default function DetailScreen() {
   const route = useRoute<RouteProp<RootStackParamList, 'Detay'>>();
   const { book } = route.params;
   const { isSaved, toggleSaved } = useSaved();
   const saved = isSaved(book.key);
-  const classic = book.firstPublishYear !== null && book.firstPublishYear < 1950;
+  const classic =
+    book.firstPublishYear !== null && book.firstPublishYear < KLASIK_YIL_SINIRI;
 
   return (
     <ScrollView contentContainerStyle={styles.container}>
