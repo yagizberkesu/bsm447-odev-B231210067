@@ -35,7 +35,12 @@ Telefonda Expo Go ile açmak için terminaldeki QR kodunu tarayın. Telefon ve b
 
 ## Teslim bilgileri
 
-- Ekran görüntüleri: _eklenecek_
+- Ekran görüntüleri (iPhone, Expo Go):
+
+| Liste | Detay | Kaydedilenler |
+|---|---|---|
+| ![Liste](docs/ekran-goruntuleri/liste.png) | ![Detay](docs/ekran-goruntuleri/detay.png) | ![Kaydedilenler](docs/ekran-goruntuleri/kaydedilenler.png) |
+
 - APK bağlantısı: _eklenecek_ (`eas build -p android --profile preview`)
-- Ekran kaydı (en fazla 1 dakika): _eklenecek_
+- Ekran kaydı (en fazla 1 dakika): [docs/ekran-goruntuleri/ekran-kaydi.mp4](docs/ekran-goruntuleri/ekran-kaydi.mp4)
  
