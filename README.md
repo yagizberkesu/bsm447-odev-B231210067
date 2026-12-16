@@ -41,6 +41,6 @@ Telefonda Expo Go ile açmak için terminaldeki QR kodunu tarayın. Telefon ve b
 |---|---|---|
 | ![Liste](docs/ekran-goruntuleri/liste.png) | ![Detay](docs/ekran-goruntuleri/detay.png) | ![Kaydedilenler](docs/ekran-goruntuleri/kaydedilenler.png) |
 
-- APK bağlantısı: _eklenecek_ (`eas build -p android --profile preview`)
+- APK bağlantısı (Expo build sayfası, APK indirme ve QR kodu burada): https://expo.dev/accounts/yagizberkesu/projects/kitap-rafi/builds/a0943e81-a78b-4449-b98a-99f2f0f646d4
 - Ekran kaydı (en fazla 1 dakika): [docs/ekran-goruntuleri/ekran-kaydi.mp4](docs/ekran-goruntuleri/ekran-kaydi.mp4)
  
