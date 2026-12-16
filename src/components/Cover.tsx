@@ -5,12 +5,24 @@ import { Image, StyleSheet, Text, View } from 'react-native';
 export function Cover({ uri }: { uri: string | null }) {
   if (!uri) {
     return (
-      <View style={[styles.cover, styles.coverPlaceholder]}>
+      <View
+        style={[styles.cover, styles.coverPlaceholder]}
+        accessible
+        accessibilityLabel="Kapak yok"
+      >
         <Text style={styles.placeholderText}>Kapak yok</Text>
       </View>
     );
   }
-  return <Image source={{ uri }} style={styles.cover} resizeMode="cover" />;
+  return (
+    <Image
+      source={{ uri }}
+      style={styles.cover}
+      resizeMode="cover"
+      accessibilityRole="image"
+      accessibilityLabel="Kitap kapağı"
+    />
+  );
 }
 
 const styles = StyleSheet.create({
